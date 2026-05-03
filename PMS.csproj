@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1E1203D4-486E-4D98-8477-908ABA17A823}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>PMS</RootNamespace>
+    <AssemblyName>PMS</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="add_emp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="add_emp.Designer.cs">
+      <DependentUpon>add_emp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BL\bl.cs" />
+    <Compile Include="BL\Punishment.cs" />
+    <Compile Include="BL\promotion.cs" />
+    <Compile Include="BL\reward.cs" />
+    <Compile Include="DL\dl_calculate_reward.cs" />
+    <Compile Include="DL\dl_check_emp.cs" />
+    <Compile Include="delete_emp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="delete_emp.Designer.cs">
+      <DependentUpon>delete_emp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DL\dl.cs" />
+    <Compile Include="DL\dl_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DL\dl_Task_record.cs" />
+    <Compile Include="DL\dl_promotion_record.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormEmployeeDisplay.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormEmployeeDisplay.Designer.cs">
+      <DependentUpon>FormEmployeeDisplay.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UI\Reports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Reports.Designer.cs">
+      <DependentUpon>Reports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\reward_form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\reward_form.Designer.cs">
+      <DependentUpon>reward_form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\reward_table_data.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\reward_table_data.Designer.cs">
+      <DependentUpon>reward_table_data.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\tasks_record.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\tasks_record.Designer.cs">
+      <DependentUpon>tasks_record.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\emp_bio_data.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\emp_bio_data.Designer.cs">
+      <DependentUpon>emp_bio_data.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\update_emp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\update_emp.Designer.cs">
+      <DependentUpon>update_emp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UI\Upload_file.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Upload_file.Designer.cs">
+      <DependentUpon>Upload_file.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="add_emp.resx">
+      <DependentUpon>add_emp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="delete_emp.resx">
+      <DependentUpon>delete_emp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DL\dl_Report.resx">
+      <DependentUpon>dl_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormEmployeeDisplay.resx">
+      <DependentUpon>FormEmployeeDisplay.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="UI\Reports.resx">
+      <DependentUpon>Reports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\reward_form.resx">
+      <DependentUpon>reward_form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\reward_table_data.resx">
+      <DependentUpon>reward_table_data.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\tasks_record.resx">
+      <DependentUpon>tasks_record.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\emp_bio_data.resx">
+      <DependentUpon>emp_bio_data.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\update_emp.resx">
+      <DependentUpon>update_emp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UI\Upload_file.resx">
+      <DependentUpon>Upload_file.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Performance-Management-ezgif.com-webp-to-jpg-converter.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-05-07 154448.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
